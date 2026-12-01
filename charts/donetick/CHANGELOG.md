@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.0.25
+- Bump appVersion to v0.1.90
+- No chart template changes required for v0.1.90: the upstream `config/selfhosted.yaml.example` schema is unchanged from v0.1.89 (the `webhook` and `mcp` blocks added in v0.1.89 are already rendered by the chart), so no new values are needed
+- Notable upstream changes since v0.1.89:
+  - Resolve weekday start timezone using chore location
+  - Chore fetch API accepts additional change filters
+  - MCP `create_chore` and `update_chore` can set reminders
+  - SQLite/Postgres schema migrations run automatically at startup
+
 ## 0.0.24
 - Switch the bundled object storage image from `quay.io/minio/minio:RELEASE.2025-04-22T22-12-26Z` to `pgsty/silo:RELEASE.2026-11-12T00-00-00Z`. PGSTY Silo is an actively maintained MinIO fork that keeps the `MINIO_*` environment variables, S3 API, on-disk format, and `/usr/bin/mc` client interface, so it is a drop-in replacement
 - Keep the `minio.*` values key and all resource, label, service, and PVC names unchanged, so existing deployments upgrade in place and retain their data; no values migration is required

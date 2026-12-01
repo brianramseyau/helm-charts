@@ -2,8 +2,8 @@ apiVersion: v2
 name: donetick
 description: A Helm chart for Donetick self-hosted deployments
 type: application
-version: 0.0.24
-appVersion: 'v0.1.89'
+version: 0.0.25
+appVersion: 'v0.1.90'
 home: https://github.com/donetick/donetick
 maintainers:
   - name: brianramseyau
