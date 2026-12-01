@@ -95,6 +95,32 @@ entries:
     version: 0.0.1
   donetick:
   - apiVersion: v2
+    appVersion: v0.1.90
+    created: "2026-12-01T07:34:13.27229546Z"
+    dependencies:
+    - condition: postgresql.enabled
+      name: postgresql
+      repository: oci://registry-1.docker.io/bitnamicharts
+      version: 16.7.27
+    description: A Helm chart for Donetick self-hosted deployments
+    digest: 9a7e93119237d0760e8b1a202aa27819c180311ac0e5a79e3da646d8cf84aeab
+    home: https://github.com/donetick/donetick
+    keywords:
+    - donetick
+    - chores
+    - tasks
+    - selfhosted
+    maintainers:
+    - name: brianramseyau
+    name: donetick
+    sources:
+    - https://github.com/donetick/donetick
+    - https://hub.docker.com/r/donetick/donetick
+    type: application
+    urls:
+    - https://github.com/brianramseyau/helm-charts/releases/download/donetick-0.0.25/donetick-0.0.25.tgz
+    version: 0.0.25
+  - apiVersion: v2
     appVersion: v0.1.89
     created: "2026-11-26T07:43:57.864863561Z"
     dependencies:
@@ -1051,4 +1077,4 @@ entries:
     urls:
     - https://github.com/brianramseyau/helm-charts/releases/download/wordle-0.0.1/wordle-0.0.1.tgz
     version: 0.0.1
-generated: "2026-11-26T07:43:57.864958144Z"
+generated: "2026-12-01T07:34:13.272525512Z"
